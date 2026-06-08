@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Naaz</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="wrapper">
+    <h1 class="title">🎂 Happy Birthday Naaz 🎂</h1>
+    <div class="date">
+      <button>8 June</button>
+    </div>
+    <div class="message">
+      <p>Dear Naaz,</p>
+      <p>Wishing you a day filled with love, laughter, and endless joy. May all your dreams come true this year. 💖</p>
+    </div>
+    <div class="btn">
+      <button id="openCard">
+        <i class="fa-regular fa-envelope"></i> Open Birthday Card
+      </button>
+    </div>
+
+    <!-- Hidden Birthday Card -->
+    <div id="card" style="display:none;">
+      <h2>To: Naaz 💖</h2>
+      <p>Happy Birthday 🥳🎂🥳! You are truly special and deserve all the happiness in the world. Stay blessed always!</p>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("openCard").addEventListener("click", function() {
+      document.getElementById("card").style.display = "block";
+    });
+  </script>
+</body>
+</html>
